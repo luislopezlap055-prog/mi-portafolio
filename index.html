@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="./styles.css" rel="stylesheet">
+    <title>Luis Lopez</title>
+  </head>
+
+  <body>
+    <header>
+      <h1>Mi Portafolio</h1>
+      <div class="cabeza"></div>
+      <nav class="nav-links">
+        <ul>
+          <li><a href="#perfil">Inicio</a></li>
+          <li><a href="#habilidades">Habilidades</a></li>
+          <li><a href="#proyectos">Proyectos</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <section id="perfil">
+        <div class="perfil-info">
+          <div class="perfil-image">
+            <img class="perfil-img" src="./imagenes/perfil.jpg" alt="Foto de perfil">
+          </div>
+          <div class="perfil-content">
+            <h3>Luis Lopez</h3>
+            <p>
+              Soy un desarrollador web apasionado por crear experiencias
+              digitales innovadoras. Con experiencia en HTML, CSS, JavaScript y
+              más.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="habilidades">
+        <h2>Habilidades</h2>
+        <ul class="tech-list">
+          <li>
+            <span class="tech-icon html-icon" aria-hidden="true"><i class="fa-brands fa-html5"></i></span>
+            HTML5
+          </li>
+          <li>
+            <span class="tech-icon css-icon" aria-hidden="true"><i class="fa-brands fa-css3-alt"></i></span>
+            CSS3
+          </li>
+          <li>
+            <span class="tech-icon js-icon" aria-hidden="true"><i class="fa-brands fa-js"></i></span>
+            JavaScript
+          </li>
+          <li>
+            <span class="tech-icon react-icon" aria-hidden="true"><i class="fa-brands fa-react"></i></span>
+            React
+          </li>
+          <li>
+            <span class="tech-icon python-icon" aria-hidden="true"><i class="fa-brands fa-python"></i></span>
+            Python
+          </li>
+        </ul>
+      </section>
+
+      <section id="proyectos">
+        <h2>Proyectos</h2>
+        <div class="card-container">
+        <article class="card">
+          <img class="card-img" src="imagenes/proyecto1.jpg" alt="Sitio web de e-commerce">
+          <div class="card-content">
+            <h3 class="card-title">Sitio Web de E-commerce</h3>
+            <p class="card-text">Un sitio web completo para vender productos en línea, con carrito de compras y pasarela de pago integrada.</p>
+            <a class="card-button" href="#">Ver proyecto</a>
+          </div>
+        </article>
+        <article class="card">
+          <img class="card-img" src="imagenes/proyecto2.jpg" alt="Aplicación de lista de tareas">
+          <div class="card-content">
+            <h3 class="card-title">Aplicación de Lista de Tareas</h3>
+            <p class="card-text">Una app web para gestionar tareas diarias, con funcionalidades de agregar, editar y eliminar tareas.</p>
+            <a class="card-button" href="#">Ver proyecto</a>
+          </div>
+        </article>
+        <article class="card">
+          <img class="card-img" src="imagenes/proyecto3.jpg" alt="Dashboard de análisis de datos">
+          <div class="card-content">
+            <h3 class="card-title">Dashboard de Análisis de Datos</h3>
+            <p class="card-text">Un dashboard interactivo para visualizar y analizar datos en tiempo real, utilizando gráficos y métricas clave.</p>
+            <a class="card-button" href="#">Ver proyecto</a>
+          </div>
+        </article>
+        </div>
+        
+      </section>
+
+      <section id="contacto">
+        <h2>Contacto</h2>
+        <form>
+          <label for="nombre">Nombre:</label>
+          <input id="nombre" name="nombre" type="text"><br>
+          <label for="email">Email:</label>
+          <input id="email" name="email" type="email"><br>
+          <label for="mensaje">Mensaje:</label>
+          <textarea id="mensaje" name="mensaje"></textarea><br>
+          <button type="submit">Enviar</button>
+        </form>
+      </section>
+    </main>
+    <footer>
+      <p>&copy; 2026 Tu Nombre. Todos los derechos reservados.</p>
+    </footer>
+  </body>
+</html>
